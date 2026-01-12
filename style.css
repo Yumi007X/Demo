@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lucida Sans Unicode";
+}
+
+.container {
+  max-width: 70vw;
+  margin: 0 auto;
+}
+
+nav {
+  background-color: #0c0c0c;
+}
+
+.nav-con {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+}
+
+.menu {
+  display: flex;
+}
+
+.menu li {
+  list-style: none;
+  margin-left: 1rem;
+}
+
+.nav-con a {
+  color: #cccccc;
+  text-decoration: none;
+}
+
+.logo a {
+  font-size: 1.5rem;
+  font-weight: bolder;
+}
+
+.menu input {
+  margin-right: -25px;
+  padding: 10px;
+  padding-right: 25px;
+  background-color: #2e2e2e;
+  border: 0px;
+  border-radius: 25px;
+  color: #cccccc;
+  height: 25px;
+}
+
+.menu input:focus {
+  border: 0px;
+  outline: none;
+}
+
+.menu button {
+  padding: 0 1rem;
+  background-color: #2e2e2e;
+  border: 0px;
+  border-radius: 25px;
+  color: #cccccc;
+  height: 25px;
+}
+
+@media (max-width: 425px) {
+  .logo {
+    margin-bottom: 1.5rem;
+  }
+
+  .nav-con {
+    padding: 1.5rem 0;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .menu {
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+  }
+
+  .menu li {
+    padding: 0.5rem 0;
+    margin-left: 0;
+  }
+
+  .menu input {
+    width: 100%;
+  }
+
+  .menu button {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+}
+
+body{
+  background:#ffffff;
+  font-family: Arial;
+  margin:20px;
+}
+
+.card {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: #0c0c0c;
+    border-style: solid;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
+}
+
+.card{
+  background:rgb(255, 255, 255);
+  border-radius:12px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:contain;
+}
+
+.price{
+  display:block;
+  margin-top:10px;
+  font-size:20px;
+  color:red;
+  font-weight:bold;
+}
+
+.pay-box{
+    width:350px;
+    background:white;
+    margin:100px auto;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.qr{
+    width:240px;
+    margin:15px 0;
+}
+
+.price{
+    font-size:22px;
+    color:#0d6efd;
+    font-weight:bold;
+}
+
+.banner{
+    width:100%;
+    height:100vh;   /* เต็มความสูงหน้าจอ */
+    overflow:hidden;
+}
+
+.banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;   /* ทำให้ภาพเต็มจอไม่บิด */
+}
+
+.banner-horizontal{
+    width:100%;
+    height:60vh;      /* ความสูงแบบแบนเนอร์แนวนอน */
+    overflow:hidden;
+}
+
+.banner-horizontal img{
+    width:100%;
+    height:100%;
+    object-fit:cover;   /* ครอบภาพให้เต็ม ไม่บิด */
+}
+
+#contact{
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+#contact h2{
+    font-size:36px;
+    margin-bottom:20px;
+    color:#00b4ff;
+}
+
+#contact p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+/* ทำให้เบอร์โทร & อีเมลเป็นกล่อง */
+#contact p{
+    background: rgba(255,255,255,0.05);
+    display:inline-block;
+    padding:10px 25px;
+    border-radius:30px;
+    margin:8px;
+}
+
+/* เอฟเฟกต์เมาส์ชี้ */
+#contact p:hover{
+    background:#00b4ff;
+    color:black;
+    transition:0.3s;
+}
+
+
